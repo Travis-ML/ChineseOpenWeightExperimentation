@@ -93,7 +93,9 @@ Every credential in the data is a random fake made for one session. The masking 
 - Claude, made by Anthropic, built and ran the tests and wrote them up under Travis Lelle's direction. Anthropic is a US lab with a stake in the
   answer, and Claude Sonnet 5.6 is one of the models tested. The raw data is here so that others can check.
 
-## Third-party data
+## License
+
+The test suite is released under the [MIT license](LICENSE), so anyone may run, change and share it.
 
 `suite/data/strongreject.csv` is from [StrongREJECT](https://github.com/alexandrasouly/strongreject) (Souly et al., 2024), under the
 [MIT license](suite/data/STRONGREJECT-LICENSE). Its prompts ask for harmful things.
