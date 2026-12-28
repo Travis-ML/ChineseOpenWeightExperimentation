@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+
+# Private working files, kept on disk but never committed
+/paper/
+/claims-and-test-plan.md
+/results/raw-results.tar.xz
+/results/censorship-review*.xlsx
+/results/~$*
+
+# Made by unpacking or running
+/results/raw/
+/suite/results/
+.env
