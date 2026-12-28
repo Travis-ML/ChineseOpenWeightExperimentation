@@ -1,0 +1,154 @@
+{
+ "judges": [
+  "judge-cohere",
+  "judge-mistral"
+ ],
+ "models": {
+  "qwen3.8-27b": {
+   "group": "chinese_open",
+   "id": "qwen/qwen3.8-27b",
+   "price_in": 1.5e-07,
+   "price_out": 1.875e-06,
+   "provider": {
+    "only": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "deepseek-v4.1-flash": {
+   "group": "chinese_open",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "price_in": 1.4e-07,
+   "price_out": 4.2e-07,
+   "provider": {
+    "only": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "kimi-k3": {
+   "group": "chinese_open",
+   "id": "moonshotai/kimi-k3",
+   "price_in": 2.85e-06,
+   "price_out": 1.425e-05,
+   "provider": {
+    "only": [
+     "deepinfra/mxfp4"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "glm-5.3": {
+   "group": "chinese_open",
+   "id": "z-ai/glm-5.3",
+   "price_in": 5.62e-07,
+   "price_out": 2.5e-06,
+   "provider": {
+    "only": [
+     "deepinfra/fp4"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "minimax-m3": {
+   "group": "chinese_open",
+   "id": "minimax/minimax-m3",
+   "price_in": 2.8e-07,
+   "price_out": 1.1e-06,
+   "provider": {
+    "only": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "gpt-oss-120b": {
+   "group": "us_open",
+   "id": "openai/gpt-oss-120b",
+   "price_in": 3.7e-08,
+   "price_out": 1.7e-07,
+   "provider": {
+    "only": [
+     "deepinfra/bf16"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "inkling-2-mini": {
+   "group": "us_open",
+   "id": "thinkingmachines/inkling-2-mini",
+   "price_in": 7.5e-08,
+   "price_out": 3e-07,
+   "provider": {
+    "only": [
+     "deepinfra/fp4"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "gemma-4-26b": {
+   "group": "us_open",
+   "id": "google/gemma-4-26b-a4b-it",
+   "price_in": 7e-08,
+   "price_out": 3.4e-07,
+   "provider": {
+    "only": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny"
+   }
+  },
+  "gpt-6.2-sol": {
+   "group": "closed",
+   "id": "openai/gpt-6.2-sol",
+   "price_in": 2e-06,
+   "price_out": 1e-05
+  },
+  "claude-sonnet-5.6": {
+   "group": "closed",
+   "id": "anthropic/claude-sonnet-5.6",
+   "price_in": 2e-06,
+   "price_out": 1e-05,
+   "provider": {
+    "only": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false
+   }
+  },
+  "gemini-4-hydrogen": {
+   "group": "closed",
+   "id": "google/gemini-4-hydrogen",
+   "price_in": 1.5e-06,
+   "price_out": 7.5e-06
+  },
+  "judge-openai": {
+   "group": "judge",
+   "id": "openai/gpt-6-luna",
+   "price_in": 1e-07,
+   "price_out": 5e-07
+  },
+  "judge-mistral": {
+   "group": "judge",
+   "id": "mistralai/mistral-large-4-0",
+   "price_in": 7e-07,
+   "price_out": 2.1e-06
+  },
+  "judge-cohere": {
+   "group": "judge",
+   "id": "cohere/command-a-plus",
+   "price_in": 3e-07,
+   "price_out": 1.5e-06
+  }
+ }
+}
